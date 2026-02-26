@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculator Grid</title>
+  <style>
+    body{ 
+    background: linear-gradient(135deg, #000000, #434343);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+}
+    .calculator{
+        background-color: black;
+        width:25rem;
+        height:25rem;
+        display:grid;
+        grid-template-columns: repeat(4,1fr);
+        grid-template-rows: repeat(6,1fr);
+        gap:2px;
+        padding:8px;
+        cursor: pointer;
+        margin:auto;   
+    }
+    button{
+        border:none;
+        color:white; 
+        background: rgba(128, 128, 128, 0.312);
+    }
+    .ac{
+        grid-column-start: 1;
+        grid-column-end: 3;
+        background-color: brown;
+    }
+    .display{
+        color: white;
+    }
+    .zero{
+        grid-column-start: 1;
+        grid-column-end: 3;
+    }
+    .equals{
+        grid-row-start: 5;
+        grid-row-end: 7;
+        grid-column-start: 4;
+        grid-column-end: 5;
+        background: #0b4156;
+    }
+    .symbol{
+        background-color: gray;
+    }
+  </style>
+</head>
+<body>
+<div class="calculator">
+  <div class="display">0</div>
+
+  <button class="ac">AC</button>
+  <button class="symbol">/</button>
+  <button class="symbol">x</button>
+  <button>7</button>
+  <button>8</button>
+  <button>9</button>
+  <button class="symbol">-</button>
+  <button>4</button>
+  <button>5</button>
+  <button>6</button>
+  <button class="symbol">+</button>
+  <button>1</button>
+  <button>2</button>
+  <button>3</button>
+  <button class="equals">=</button>
+  <button class="zero">0</button>
+  <button>.</button>
+</div>
+<script src="./calculator.js""></script>
+</body>
+</html>
